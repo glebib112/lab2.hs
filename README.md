@@ -6,7 +6,7 @@ safeDiv :: (Eq a, Fractional a) => a -> a -> Maybe a
 safeDiv _ 0 = Nothing
 safeDiv x y = Just (x / y)
 
-mkMultiplier :: Num a => a -> (a -> a)
+mkMultiplier :: Num a => a -> (a -> a)h
 mkMultiplier k = \x -> k * x
 
 applyTwice :: (a -> a) -> a -> a
